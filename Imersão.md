@@ -29,3 +29,38 @@ O projeto tem como objetivo atender os seguintes tipos de pessoas:
 - Funcionários do **UAU Dog** responsáveis por gerenciar os serviços de banho e tosa.  
 - Administradores do **UAU Dog** que desejam melhorar a organização e aumentar a satisfação do cliente.  
 - Clientes interessados em agendar serviços veterinários no futuro, como consultas e vacinação.  
+
+## Benefícios do Projeto
+
+A API para agendamento de banho e tosa do **UAU Dog** trará diversos benefícios, incluindo:
+
+- **Agilidade no Atendimento:** O sistema automatiza a organização de horários, evitando conflitos e otimizando a gestão do tempo.  
+- **Melhor Experiência do Cliente:** Com agendamentos organizados, os clientes terão seus pets atendidos pontualmente e com maior qualidade no serviço.  
+- **Histórico de Clientes e Pets:** Registros detalhados de clientes e pets permitem um atendimento personalizado, fortalecendo o relacionamento com o consumidor.  
+- **Aumento da Produtividade:** Funcionários não precisarão lidar com tarefas manuais de organização, concentrando-se no atendimento e execução dos serviços.  
+- **Possibilidade de Expansão:** A estrutura modular da API permite que outros serviços, como vacinação e consultas, sejam integrados no futuro, atendendo a novas demandas do mercado.  
+
+---
+
+## Produtos Semelhantes
+
+- **PetBooking:** Um sistema de agendamento específico para pet shops e clínicas veterinárias, destacando-se pela integração entre serviços.  
+- **InBarberApp:** Voltado para barbearias, mostra como sistemas de agendamento podem ser adaptados a diferentes nichos, melhorando o atendimento e a organização.  
+
+Assim como os exemplos acima, a API de agendamentos para pets trará benefícios ao setor, preenchendo uma lacuna essencial na gestão de serviços para banho e tosa.
+
+---
+
+## Personas
+
+### **Cliente: Gerson Rodrigues, 32 anos**  
+- **Perfil:** Dono do Floquinho, um poodle de 3 anos. Gerson é um cliente fiel do UAU Dog, mas sempre encontra dificuldades para agendar o banho e tosa, perdendo tempo ligando para a loja.  
+- **Benefícios da API:** Com o novo sistema, Gerson pode agendar serviços rapidamente pelo site ou aplicativo, visualizando horários disponíveis e recebendo lembretes automáticos. Isso facilita sua rotina e garante um atendimento pontual para o Floquinho.  
+
+### **Funcionário: Ana Clara, 28 anos**  
+- **Perfil:** Funcionária do UAU Dog, Ana trabalha no banho e tosa, sendo responsável por atender cerca de 10 pets por dia. Atualmente, gasta tempo desnecessário com ligações e organização manual de horários.  
+- **Benefícios da API:** A automação do agendamento libera Ana para se concentrar no atendimento dos pets. Ela também tem acesso à agenda digital, sabendo exatamente quais serviços deve realizar a cada horário.  
+
+### **Administrador: Rafael Almeida, 40 anos**  
+- **Perfil:** Proprietário do UAU Dog, Rafael busca otimizar as operações do negócio para atender mais clientes sem aumentar os custos fixos.  
+- **Benefícios da API:** Rafael tem acesso a relatórios detalhados sobre agendamentos, clientes e receitas, o que o ajuda a planejar promoções e identificar padrões de comportamento dos clientes. Além disso, ele pode expandir os serviços da API para incluir vacinação e consultas no futuro.  
