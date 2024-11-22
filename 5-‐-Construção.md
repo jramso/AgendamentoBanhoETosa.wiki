@@ -62,3 +62,76 @@ classDiagram
     Pet "1" --> "0..*" Agendamento : está incluído em
     Servico "1" --> "0..*" Agendamento : está associado a
 ```
+
+## Diagrama de Classes do Domínio
+
+```mermaid
+classDiagram
+    class Cliente {
+        +int Id
+        +string Nome
+        +string Telefone
+        +string Email
+        +List~Agendamento~ Agendamentos
+    }
+    
+    class Pet {
+        +int Id
+        +string Nome
+        +string Tipo
+        +int ClienteId
+        +Cliente Cliente
+        +List~Agendamento~ Agendamentos
+    }
+    
+    class Servico {
+        +int Id
+        +string Nome
+        +decimal Preco
+        +List~Agendamento~ Agendamentos
+    }
+    
+    class Agendamento {
+        +int Id
+        +DateTime DataHora
+        +int ClienteId
+        +Cliente Cliente
+        +int PetId
+        +Pet Pet
+        +int ServicoId
+        +Servico Servico
+    }
+    
+    Cliente "1" --> "0..*" Agendamento
+    Pet "1" --> "0..*" Agendamento
+    Servico "1" --> "0..*" Agendamento
+    Agendamento --> Cliente
+    Agendamento --> Pet
+    Agendamento --> Servico
+```
+> O diagrama de classes representa as entidades do domínio da aplicação e seus relacionamentos. A classe Cliente está associada a múltiplos Agendamentos, enquanto cada Pet também pode participar de vários Agendamentos. A classe Servico lista os serviços disponíveis (banho, tosa etc.) e também se relaciona com Agendamento.
+
+## Diagrama de Caso de Uso
+
+```mermaid
+usecaseDiagram
+    actor Cliente as "Cliente"
+    actor Administrador as "Administrador"
+    actor Funcionario as "Funcionário"
+    
+    Cliente --> (Agendar Banho e Tosa)
+    Cliente --> (Consultar Agendamentos)
+    
+    Funcionario --> (Gerenciar Agendamentos)
+    Funcionario --> (Consultar Histórico de Serviços)
+    
+    Administrador --> (Adicionar Serviços)
+    Administrador --> (Gerenciar Clientes)
+    Administrador --> (Consultar Relatórios)
+```
+
+O diagrama de caso de uso identifica as interações entre os diferentes atores do sistema e as funcionalidades disponíveis.
+
+O Cliente pode agendar serviços e consultar seus agendamentos.
+O Funcionário gerencia os agendamentos e consulta históricos de serviços.
+O Administrador realiza ações administrativas, como adicionar novos serviços, gerenciar clientes e consultar relatórios.
