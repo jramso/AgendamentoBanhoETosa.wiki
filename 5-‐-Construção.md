@@ -113,22 +113,8 @@ classDiagram
 
 ## Diagrama de Caso de Uso
 
-```mermaid
-usecaseDiagram
-    actor Cliente as "Cliente"
-    actor Administrador as "Administrador"
-    actor Funcionario as "Funcionário"
-    
-    Cliente --> (Agendar Banho e Tosa)
-    Cliente --> (Consultar Agendamentos)
-    
-    Funcionario --> (Gerenciar Agendamentos)
-    Funcionario --> (Consultar Histórico de Serviços)
-    
-    Administrador --> (Adicionar Serviços)
-    Administrador --> (Gerenciar Clientes)
-    Administrador --> (Consultar Relatórios)
-```
+![Diagrama](//www.plantuml.com/plantuml/png/RP1H3e8m343_Tuf-oWTNC229-grUe66DDXbhqWslv04y0XTpmX8WyBdkvUrrLOYeiU-SmJQAGkEOVAHygct7daDKjA9vTkvzo-9HMOp9E9Jb4Gxraxn5XHFwbm31Gm8MQwGH7tgNdeG9xjALXCAOXNKYBwIKHXjo0yxAQoeTligjW2Muaxvv-8psrHuvrlBaMO1xtDoH5zd7veeREHmp_i8gfQVF_G40)
+
 
 O diagrama de caso de uso identifica as interações entre os diferentes atores do sistema e as funcionalidades disponíveis.
 
