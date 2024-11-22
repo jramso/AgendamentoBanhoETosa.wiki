@@ -13,3 +13,52 @@
 
 - **Swagger:**  
  > Implementado para documentar a API, o Swagger simplifica a comunicação com desenvolvedores e facilita o teste dos endpoints, garantindo que a API seja facilmente compreendida e utilizada.  
+
+
+## Diagrama de Projeto
+
+### Diagrama de Entidades
+
+```mermaid
+classDiagram
+    class Cliente {
+        +int Id
+        +string Nome
+        +string Telefone
+        +string Endereco
+        +List~Agendamento~ Agendamentos
+    }
+
+    class Pet {
+        +int Id
+        +string Nome
+        +string Raca
+        +int Idade
+        +int ClienteId
+        +Cliente Cliente
+        +List~Agendamento~ Agendamentos
+    }
+
+    class Servico {
+        +int Id
+        +string Nome
+        +decimal Preco
+        +List~Agendamento~ Agendamentos
+    }
+
+    class Agendamento {
+        +int Id
+        +DateTime DataHora
+        +int ClienteId
+        +int PetId
+        +int ServicoId
+        +Cliente Cliente
+        +Pet Pet
+        +Servico Servico
+    }
+
+    Cliente "1" --> "0..*" Pet : possui
+    Cliente "1" --> "0..*" Agendamento : agenda
+    Pet "1" --> "0..*" Agendamento : está incluído em
+    Servico "1" --> "0..*" Agendamento : está associado a
+```
