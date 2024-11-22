@@ -64,3 +64,34 @@ Assim como os exemplos acima, a API de agendamentos para pets trará benefícios
 ### **Administrador: Rafael Almeida, 40 anos**  
 - **Perfil:** Proprietário do UAU Dog, Rafael busca otimizar as operações do negócio para atender mais clientes sem aumentar os custos fixos.  
 - **Benefícios da API:** Rafael tem acesso a relatórios detalhados sobre agendamentos, clientes e receitas, o que o ajuda a planejar promoções e identificar padrões de comportamento dos clientes. Além disso, ele pode expandir os serviços da API para incluir vacinação e consultas no futuro.  
+
+
+## Soluções Encontradas
+
+As principais soluções implementadas no projeto incluem:
+
+- **Automação dos Agendamentos:** Redução de erros manuais ao automatizar o controle de horários.  
+- **Cadastro Centralizado de Clientes e Pets:** Criação de um banco de dados unificado para facilitar o acesso a informações.  
+- **Relacionamento entre Entidades:** Utilização de relações no banco de dados (como cliente, pet, e serviço) para garantir integridade e clareza nos registros.  
+- **Estrutura Modular e Escalável:** O sistema foi projetado para permitir a expansão para outros serviços, como consultas veterinárias e vacinação.  
+
+---
+
+## Diferencial do Projeto
+
+O principal diferencial do projeto é sua **modularidade** e foco em **integração futura**. Além de atender às necessidades de banho e tosa, a API está preparada para incorporar novos serviços, como agendamentos para vacinação e tratamentos veterinários, trazendo uma solução completa para gestão de pet shops e clínicas. 
+
+A estrutura **RESTful** facilita a integração com aplicativos e plataformas web, oferecendo uma experiência moderna para usuários e funcionários.
+
+---
+
+## Backlog do Projeto
+
+| **ID** | **História do Usuário**                                                                 | **MoSCoW**  | **Importância** | **Roadmap** |
+|--------|-----------------------------------------------------------------------------------------|-------------|-----------------|-------------|
+| 01     | Como cliente, quero agendar um banho e tosa para meu pet, escolhendo um horário disponível. | Must Have   | Alta            | Sprint 1    |
+| 02     | Como administrador, quero acessar relatórios de agendamentos para identificar os horários mais procurados. | Should Have | Média           | Sprint 2    |
+| 03     | Como funcionário, quero visualizar minha agenda diária para organizar meu trabalho.         | Must Have   | Alta            | Sprint 1    |
+| 04     | Como cliente, quero receber lembretes de agendamentos para não esquecer meus horários.      | Could Have  | Baixa           | Sprint 3    |
+| 05     | Como administrador, quero cadastrar novos serviços além de banho e tosa.                   | Should Have | Média           | Sprint 2    |
+| 06     | Como cliente, quero consultar o histórico de serviços realizados para o meu pet.           | Could Have  | Baixa           | Sprint 3    |
