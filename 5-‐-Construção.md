@@ -113,7 +113,8 @@ classDiagram
 
 ## Diagrama de Caso de Uso
 
-![Diagrama](//www.plantuml.com/plantuml/png/RP1H3e8m343_Tuf-oWTNC229-grUe66DDXbhqWslv04y0XTpmX8WyBdkvUrrLOYeiU-SmJQAGkEOVAHygct7daDKjA9vTkvzo-9HMOp9E9Jb4Gxraxn5XHFwbm31Gm8MQwGH7tgNdeG9xjALXCAOXNKYBwIKHXjo0yxAQoeTligjW2Muaxvv-8psrHuvrlBaMO1xtDoH5zd7veeREHmp_i8gfQVF_G40)
+![Diagrama](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuNBCoKnELT2rKt3AJyv9pCIo3Ld9oKlDIoCpoIbCJYtIK8bCJYpD0CtFJ2rKkx9oSuqBA0nLSB9Lp5D1YtFoM98p2nLf9KL80)
+
 
 
 O diagrama de caso de uso identifica as interações entre os diferentes atores do sistema e as funcionalidades disponíveis.
