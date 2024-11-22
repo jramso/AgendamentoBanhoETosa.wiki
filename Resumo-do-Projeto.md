@@ -1,4 +1,4 @@
-# RESUMO DO PROJETO
+# Resumo do Projeto
 
 > O UAU Dog é um estabelecimento especializado em serviços para pets, oferecendo pet shop, banho e tosa, e clínica veterinária. No entanto, o serviço de banho e tosa ainda é gerenciado manualmente, o que causa uma série de problemas, como atrasos, dificuldade no controle de horários, ausência de um registro histórico de atendimentos e perda de oportunidades de fidelização de clientes. Para resolver essas questões, este projeto visa desenvolver uma API que automatize o processo de agendamento e gerenciamento dos serviços de banho e tosa, fornecendo um sistema organizado, eficiente e escalável.`
 
