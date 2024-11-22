@@ -113,7 +113,7 @@ classDiagram
 
 ## Diagrama de Caso de Uso
 
-![Diagrama](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuNBCoKnELT2rKt3AJyv9pCIo3Ld9oKlDIoCpoIbCJYtIK8bCJYpD0CtFJ2rKkx9oSuqBA0nLSB9Lp5D1YtFoM98p2nLf9KL80)
+![Diagrama](https://www.plantuml.com/plantuml/png/NT31JSKm30RWUwRmaNV81WYrL0BEm09MOu6br9QSb1FxC00ZTB4NjJcqFjhwzEktXrBHwhhaW7DLWoapIQK-ZMbXuL8DarhVlQmoimeQQmYTGunFy31-aIGqU4RvLY3ur8AtAvbKoffhGmTUIAgMMmYdr4E-ab5RUUdXEVAjDTt-ZMU5HF11ziFRtvv-kQENJNpadA1phaS_n3FVufqoxZLysyVV6Dr71vBKVdy7)
 
 
 
