@@ -19,6 +19,9 @@
 
 ### Diagrama de Entidades
 
+![Diagrama de Entidades](https://github.com/user-attachments/assets/1a7abbd4-2aea-4888-89ca-266484c4e2ec)
+
+
 ```mermaid
 classDiagram
     class Cliente {
