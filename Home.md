@@ -5,7 +5,7 @@
 
 # Sumário
 
-1. [Equipe](#equipe)  
+1. [Equipe](https://github.com/jramso/AgendamentoBanhoETosa/wiki/1-‐-Equipe)  
 2. [Objetivo Estratégico do Projeto](#objetivo-estratégico-do-projeto)  
 3. [Resumo do Projeto](#resumo-do-projeto)  
 4. [Imersão](#imersão)  
