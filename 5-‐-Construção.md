@@ -22,106 +22,16 @@
 ![Diagrama de Entidades](https://github.com/user-attachments/assets/1a7abbd4-2aea-4888-89ca-266484c4e2ec)
 
 
-```mermaid
-classDiagram
-    class Cliente {
-        +int Id
-        +string Nome
-        +string Telefone
-        +string Endereco
-        +List~Agendamento~ Agendamentos
-    }
-
-    class Pet {
-        +int Id
-        +string Nome
-        +string Raca
-        +int Idade
-        +int ClienteId
-        +Cliente Cliente
-        +List~Agendamento~ Agendamentos
-    }
-
-    class Servico {
-        +int Id
-        +string Nome
-        +decimal Preco
-        +List~Agendamento~ Agendamentos
-    }
-
-    class Agendamento {
-        +int Id
-        +DateTime DataHora
-        +int ClienteId
-        +int PetId
-        +int ServicoId
-        +Cliente Cliente
-        +Pet Pet
-        +Servico Servico
-    }
-
-    Cliente "1" --> "0..*" Pet : possui
-    Cliente "1" --> "0..*" Agendamento : agenda
-    Pet "1" --> "0..*" Agendamento : está incluído em
-    Servico "1" --> "0..*" Agendamento : está associado a
-```
 
 ## Diagrama de Classes do Domínio
+![Diagrama Dominio2_page-0001 (1)](https://github.com/user-attachments/assets/47b7ff01-246d-403d-af18-d3e002fc6c47)
 
-```mermaid
-classDiagram
-    class Cliente {
-        +int Id
-        +string Nome
-        +string Telefone
-        +string Email
-        +List~Agendamento~ Agendamentos
-    }
-    
-    class Pet {
-        +int Id
-        +string Nome
-        +string Tipo
-        +int ClienteId
-        +Cliente Cliente
-        +List~Agendamento~ Agendamentos
-    }
-    
-    class Servico {
-        +int Id
-        +string Nome
-        +decimal Preco
-        +List~Agendamento~ Agendamentos
-    }
-    
-    class Agendamento {
-        +int Id
-        +DateTime DataHora
-        +int ClienteId
-        +Cliente Cliente
-        +int PetId
-        +Pet Pet
-        +int ServicoId
-        +Servico Servico
-    }
-    
-    Cliente "1" --> "0..*" Agendamento
-    Pet "1" --> "0..*" Agendamento
-    Servico "1" --> "0..*" Agendamento
-    Agendamento --> Cliente
-    Agendamento --> Pet
-    Agendamento --> Servico
-```
+
 > O diagrama de classes representa as entidades do domínio da aplicação e seus relacionamentos. A classe Cliente está associada a múltiplos Agendamentos, enquanto cada Pet também pode participar de vários Agendamentos. A classe Servico lista os serviços disponíveis (banho, tosa etc.) e também se relaciona com Agendamento.
 
-## Diagrama de Caso de Uso
+As classes de controller recebem as informações da View, Passam para a camada de Serviço que faz os tratamentos lógicos quando cabe e lança as exceções em caso de erro, passando então para a camada de repositório que trata para o modelo de entidades e envia para o banco de dados.
 
-![Diagrama](https://www.plantuml.com/plantuml/png/NT31JSKm30RWUwRmaNV81WYrL0BEm09MOu6br9QSb1FxC00ZTB4NjJcqFjhwzEktXrBHwhhaW7DLWoapIQK-ZMbXuL8DarhVlQmoimeQQmYTGunFy31-aIGqU4RvLY3ur8AtAvbKoffhGmTUIAgMMmYdr4E-ab5RUUdXEVAjDTt-ZMU5HF11ziFRtvv-kQENJNpadA1phaS_n3FVufqoxZLysyVV6Dr71vBKVdy7)
+### Imagem de exemplo:
+![exemplo CSRM MVC](https://github.com/user-attachments/assets/5bdbcbf7-3112-4eca-8414-d00f5c8906fa)
 
 
-
-O diagrama de caso de uso identifica as interações entre os diferentes atores do sistema e as funcionalidades disponíveis.
-
-O Cliente pode agendar serviços e consultar seus agendamentos.
-O Funcionário gerencia os agendamentos e consulta históricos de serviços.
-O Administrador realiza ações administrativas, como adicionar novos serviços, gerenciar clientes e consultar relatórios.
